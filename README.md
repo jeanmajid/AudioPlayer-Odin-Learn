@@ -1,0 +1,1 @@
+This is me just doing random stuff, I spun a wheel of languages and landed on odin, so I made this small thing just to experiment
